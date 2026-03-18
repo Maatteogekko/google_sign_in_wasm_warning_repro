@@ -1,0 +1,11 @@
+[tools]
+flutter = { version = "3.41.4-stable" }
+
+[env]
+PUB_CACHE = "{{config_root}}/.pub-cache"
+
+_.path = ["{{env.PUB_CACHE}}/bin"]
+
+[settings]
+experimental = true
+auto_install = false
